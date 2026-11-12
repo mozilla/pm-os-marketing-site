@@ -1748,6 +1748,22 @@ ssh-add ~/.ssh/id_ed25519</code></pre>
 
       <div class="steps">
         <div class="step">
+          <h3>Version 0.8.2 — November 12, 2026</h3>
+          <p><strong>New:</strong></p>
+          <ul>
+            <li><strong>Safer Redash widget deletes</strong> — A widget delete now needs a saved copy of the dashboard before it runs, so a failed save can no longer let a delete through.</li>
+            <li><strong>Version ranges in Python install checks</strong> — For Python packages, the install age check now looks at the version a range would actually install.</li>
+          </ul>
+          <p><strong>Things you may notice on day one:</strong></p>
+          <ul>
+            <li>A Redash widget delete run by hand now stops unless the saved dashboard copy is named.</li>
+            <li>Some text that only mentions a package install no longer trips the install check.</li>
+            <li>Python installs with a version range are now checked against the release they would actually get.</li>
+          </ul>
+          <p><a href="https://github.com/mozilla/internal-aidev-plugins/blob/v0.8.2/plugins/pm-os-base/RELEASE_NOTES_0.8.2.md">Full release notes</a></p>
+        </div>
+
+        <div class="step">
           <h3>Version 0.8.1 — November 5, 2026</h3>
           <p><strong>New:</strong></p>
           <ul>

@@ -1748,6 +1748,27 @@ ssh-add ~/.ssh/id_ed25519</code></pre>
 
       <div class="steps">
         <div class="step">
+          <h3>Version 0.8.4 — December 3, 2026</h3>
+          <p><strong>New:</strong></p>
+          <ul>
+            <li><strong>GitHub public-repo calls checked more.</strong> A GitHub call that makes a repository public through a whole-input variable now asks before it runs.</li>
+            <li><strong>Bugzilla writes from scripts ask.</strong> Scripts that post to Bugzilla through the plugin's own client now ask first, the same as direct Bugzilla writes; reads stay quiet.</li>
+            <li><strong>Git remote changes checked more closely.</strong> A git command that changes a remote's address is now caught even when a read-style option comes after the address.</li>
+            <li><strong>Secret-looking config files blocked.</strong> Reading a file with no extension that is named like a token, secret or credential in an app's settings folder is now blocked.</li>
+            <li><strong>Experiment updates read plainly.</strong> Experiment learnings are written so someone outside the squad can repeat them.</li>
+            <li><strong>Google Docs tabs can be created.</strong> Claude can create, rename and delete Google Docs tabs through the API, and the org weeknote skill can add an empty tab.</li>
+          </ul>
+          <p><strong>Things you may notice on day one:</strong></p>
+          <ul>
+            <li>Some scripts that write to Bugzilla now ask before they run.</li>
+            <li>A git command that changes a remote's address is checked even when a read-style option follows the address.</li>
+            <li>Reading a file with no extension that is named like a token, secret or credential is now blocked.</li>
+            <li>The org weeknote skill can add an empty tab, but you still copy the template tab by hand.</li>
+          </ul>
+          <p><a href="https://github.com/mozilla/internal-aidev-plugins/blob/v0.8.4/plugins/pm-os-base/RELEASE_NOTES_0.8.4.md">Full release notes</a></p>
+        </div>
+
+        <div class="step">
           <h3>Version 0.8.3 — November 26, 2026</h3>
           <p><strong>New:</strong></p>
           <ul>

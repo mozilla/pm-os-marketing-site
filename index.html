@@ -1748,6 +1748,26 @@ ssh-add ~/.ssh/id_ed25519</code></pre>
 
       <div class="steps">
         <div class="step">
+          <h3>Version 0.8.5 — December 10, 2026</h3>
+          <p><strong>New:</strong></p>
+          <ul>
+            <li><strong>Roadmap status checks</strong> — The roadmap status skill now checks each ticket against where its work actually landed, not only the date of its last status comment.</li>
+            <li><strong>Ask before At Risk</strong> — The skill asks before it drafts an At Risk status, and it can move the release target instead.</li>
+            <li><strong>Release target on drafts</strong> — Status drafts show the release a ticket is aimed at when that release is recorded.</li>
+            <li><strong>File listings with dashes</strong> — <code>/merge-context</code> and <code>/done</code> no longer report files with dashes or accents as deleted from the shared team folder.</li>
+            <li><strong>Result checks for analysis</strong> — Analysis runs sanity checks on query results before it presents them.</li>
+          </ul>
+          <p><strong>Things you may notice on day one:</strong></p>
+          <ul>
+            <li>Status drafts are capped at a short list of bullets before they are posted.</li>
+            <li>Roadmap status checks take longer on large scopes because they read more sources.</li>
+            <li>Merge and done no longer offer to delete local copies of files whose names contain dashes or accents.</li>
+            <li>Analysis results can now come with a warning when a check fails.</li>
+          </ul>
+          <p><a href="https://github.com/mozilla/internal-aidev-plugins/blob/v0.8.5/plugins/pm-os-base/RELEASE_NOTES_0.8.5.md">Full release notes</a></p>
+        </div>
+
+        <div class="step">
           <h3>Version 0.8.4 — December 3, 2026</h3>
           <p><strong>New:</strong></p>
           <ul>

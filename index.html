@@ -857,7 +857,7 @@ a:focus-visible, button:focus-visible {
 
       <div style="margin-top: var(--space-xl);">
         <h3 style="font-size: 1.75rem; font-weight: 600; margin-bottom: var(--space-sm);">Pre-Built Skills to Make PM Life Easier</h3>
-        <p style="color: var(--text-secondary); margin-bottom: var(--space-md); max-width: var(--text-width);">This is just a sample of the variety of skills available in the PM OS — 87 skills covering everything from experiment design to data analysis to stakeholder updates.</p>
+        <p style="color: var(--text-secondary); margin-bottom: var(--space-md); max-width: var(--text-width);">This is just a sample of the variety of skills available in the PM OS — 88 skills covering everything from experiment design to data analysis to stakeholder updates.</p>
         <div class="features">
           <div class="feature-card">
             <h3>/write-experiment-brief</h3>
@@ -924,7 +924,7 @@ a:focus-visible, button:focus-visible {
     <section class="section-contained">
       <div class="section-header">
         <h2>Skills Reference</h2>
-        <p>A selection of the 87 skills in PM OS, organized by job to be done. Use the filters to browse by category or team.</p>
+        <p>A selection of the 88 skills in PM OS, organized by job to be done. Use the filters to browse by category or team.</p>
       </div>
 
       <div class="skills-browser">
@@ -1747,6 +1747,27 @@ ssh-add ~/.ssh/id_ed25519</code></pre>
       </div>
 
       <div class="steps">
+        <div class="step">
+          <h3>Version 0.10.0 — December 24, 2026</h3>
+          <p><strong>New:</strong></p>
+          <ul>
+            <li><strong>Feature usage readouts for AI Pod</strong> — The new <code>/ai-write-feature-readout</code> skill builds a usage page for a feature, with its numbers, findings and step-by-step screenshots, or refreshes a page someone else made.</li>
+            <li><strong>Readouts wait for your yes</strong> — Nothing goes to the team web page until you confirm in chat, and the numbers on the page come from saved query results.</li>
+            <li><strong>Screenshots are never drawn</strong> — The readout skill uses real captures, design mocks or screenshots you provide, and it never generates a screen.</li>
+            <li><strong>Rendering no longer applies updates</strong> — On current Firefox, rendering slides does not apply a waiting update, so your open browser is not restarted by it.</li>
+            <li><strong>Toast configs use the current enrollment query</strong> — Generated OS toast experiment configs now use the current enrollment query, which keeps profiles shared across several installs from skewing one group.</li>
+            <li><strong>Lapsed-user segment for toast tests</strong> — When a toast targets lapsed users, its config adds a segment for people who had no activity in the window before they enrolled.</li>
+            <li><strong>Events-table metrics scan less data</strong> — Custom metrics on the Firefox events table now filter in the data source, so the analysis scans only the events it needs and is less likely to time out.</li>
+          </ul>
+          <p><strong>Things you may notice on day one:</strong></p>
+          <ul>
+            <li>Readout sites are named by feature, with no username, so teammates can find and refresh them.</li>
+            <li>A render with several slides can take several minutes, so let it finish instead of stopping it.</li>
+            <li>The Firefox cleanup after slide renders covers macOS and Linux only.</li>
+          </ul>
+          <p><a href="https://github.com/mozilla/internal-aidev-plugins/blob/v0.10.0/plugins/pm-os-base/RELEASE_NOTES_0.10.0.md">Full release notes</a></p>
+        </div>
+
         <div class="step">
           <h3>Version 0.9.0 — December 17, 2026</h3>
           <p><strong>New:</strong></p>
